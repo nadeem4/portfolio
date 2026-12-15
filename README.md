@@ -82,6 +82,10 @@ Below the pins, every other shown repo pushed in 2024 or later is listed under "
 - `featured` - the fallback for the profile pins when no token is set, in pin order.
 - `hidden` - removed from every view, pinned or not. Only repos that pass the description gate need listing here.
 
+## Privacy page
+
+`/privacy` is the privacy policy of Channels Analytics, the private tool that reads YouTube Analytics for my own channels. The Google Cloud consent screen of project `channels-analytics` links to it, so keep the page in step with what that tool reads and stores.
+
 ## Development
 
 ```bash

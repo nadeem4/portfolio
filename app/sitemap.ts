@@ -28,6 +28,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/privacy`,
+      changeFrequency: 'yearly',
+      priority: 0.1,
+    },
     // One entry per category page. Derived from the catalog rather than listed
     // by hand, so a category added in Notion becomes crawlable on the next sync.
     // Ranked below /blog: the hub is the entry point, a topic page a slice of it.
