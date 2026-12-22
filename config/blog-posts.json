@@ -1,5 +1,85 @@
 [
   {
+    "id": "c6b012bc4d8b",
+    "title": "LMCache: Keeping the KV Cache After the Request Ends",
+    "subtitle": "The KV cache disappears when GPU memory runs out — LMCache keeps it in CPU memory, disk, or remote storage and reloads it later.",
+    "url": "https://medium.com/learnwithnk/lmcache-keeping-the-kv-cache-after-the-request-ends-c6b012bc4d8b",
+    "date": "2026-10-28",
+    "category": "Backend & Infra"
+  },
+  {
+    "id": "3b5c20585353",
+    "title": "AirLLM: How a 70B Model Runs on a 4 GB GPU",
+    "subtitle": "Layer-wise inference streams one transformer layer at a time from disk. How it works, and the token-rate bill it hands you.",
+    "url": "https://medium.com/learnwithnk/airllm-how-a-70b-model-runs-on-a-4-gb-gpu-3b5c20585353",
+    "date": "2026-10-27",
+    "category": "Backend & Infra"
+  },
+  {
+    "id": "3d20fffd4834",
+    "title": "How llm-d 1.0 Stops Agent Traffic From Recomputing the Same Prompt",
+    "subtitle": "Why a round-robin load balancer breaks under agent traffic, and the four pieces llm-d 1.0 puts in front of vLLM to fix it.",
+    "url": "https://medium.com/learnwithnk/how-llm-d-1-0-stops-agent-traffic-from-recomputing-the-same-prompt-3d20fffd4834",
+    "date": "2026-10-25",
+    "category": "System Design Case Studies"
+  },
+  {
+    "id": "b1c497cbc80d",
+    "title": "Structured Retrieval: Text-to-SQL, Tables and Mixed Answers",
+    "subtitle": "When a RAG answer lives in rows: curated views, typed tools, text-to-SQL that fails safely, and rows merged with passages",
+    "url": "https://medium.com/learnwithnk/structured-retrieval-text-to-sql-tables-and-mixed-answers-b1c497cbc80d",
+    "date": "2026-10-12",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "c17ef5b53d9b",
+    "title": "Query Understanding Beyond Rewriting: Conversation Condensing, Self-Querying Filters and Routing",
+    "subtitle": "What a RAG chat pipeline decides before search: condense the conversation, skip or clarify, route, and turn the question into filters",
+    "url": "https://medium.com/learnwithnk/query-understanding-beyond-rewriting-conversation-condensing-self-querying-filters-and-routing-c17ef5b53d9b",
+    "date": "2026-10-05",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "7f67b189a1cd",
+    "title": "The Document Lifecycle: Versions, Deletes, Orphaned Chunks and Blue/Green Re-indexing",
+    "subtitle": "What engineers actually do to keep an index correct through updates, deletes, erasure requests and full re-indexes",
+    "url": "https://medium.com/learnwithnk/the-document-lifecycle-versions-deletes-orphaned-chunks-and-blue-green-re-indexing-7f67b189a1cd",
+    "date": "2026-10-04",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "8e81d6c2c49c",
+    "title": "Choosing and Operating an Embedding Model for RAG",
+    "subtitle": "Changing an embedding model means re-embedding and reindexing everything, so you decide with a small experiment and commit once.",
+    "url": "https://medium.com/learnwithnk/choosing-and-operating-an-embedding-model-for-rag-8e81d6c2c49c",
+    "date": "2026-10-03",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "e6ea55662d07",
+    "title": "Advanced Chunking: Parent-Child, Contextual Retrieval, Late Chunking and Hierarchical Summaries",
+    "subtitle": "Four things a chunk can lack, the chunking technique that restores each, and how to test a strategy before re-embedding everything.",
+    "url": "https://medium.com/learnwithnk/advanced-chunking-parent-child-contextual-retrieval-late-chunking-and-hierarchical-summaries-e6ea55662d07",
+    "date": "2026-10-02",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "fa19a3b63304",
+    "title": "Metadata and Enrichment: What to Store Beside Each Chunk",
+    "subtitle": "Everything stored beside a chunk does one of six jobs: help filter it, find it, cite it, navigate from it, rank it or maintain it.",
+    "url": "https://medium.com/learnwithnk/metadata-and-enrichment-what-to-store-beside-each-chunk-fa19a3b63304",
+    "date": "2026-10-02",
+    "category": "RAG on PDFs"
+  },
+  {
+    "id": "216675ec62be",
+    "title": "Chunking Fundamentals: What Chunk Size Actually Trades Off",
+    "subtitle": "A chunk longer than the embedding model's input limit is stored whole and embedded only up to the limit.",
+    "url": "https://medium.com/learnwithnk/chunking-fundamentals-what-chunk-size-actually-trades-off-216675ec62be",
+    "date": "2026-09-30",
+    "category": "AI System Design"
+  },
+  {
     "id": "949363696e17",
     "title": "Parsing Documents: PDFs, Tables, Scans and Layout",
     "subtitle": "Parsing sets the ceiling for everything after it, so a table that lost its column headers stays unlabelled through chunking, embedding and retrieval.",
